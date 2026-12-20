@@ -1,0 +1,22 @@
+{
+  "providers": [
+    { "id": "groq", "base_url": "https://api.groq.com/openai/v1", "key_env": "GROQ_API_KEY", "reset": "rolling", "data_use": "unknown", "source": "https://console.groq.com/docs/rate-limits", "checked": null,
+      "models": [ { "id": "llama-3.3-70b-versatile", "context": 131072, "tools": true, "vision": false, "limits": { "rpm": 30, "rpd": 1000, "tpm": 12000, "tpd": 100000 } }, { "id": "llama-3.1-8b-instant", "context": 131072, "tools": true, "vision": false, "limits": { "rpm": 30, "rpd": 14400, "tpm": 6000, "tpd": 500000 } } ] },
+    { "id": "cerebras", "base_url": "https://api.cerebras.ai/v1", "key_env": "CEREBRAS_API_KEY", "reset": "utc", "data_use": "unknown", "source": "https://inference-docs.cerebras.ai/support/rate-limits", "checked": null,
+      "models": [ { "id": "llama-3.3-70b", "context": 65536, "tools": true, "vision": false, "limits": { "rpm": 30, "rpd": 14400, "tpm": 60000, "tpd": 1000000 } } ] },
+    { "id": "gemini", "base_url": "https://generativelanguage.googleapis.com/v1beta/openai", "key_env": "GEMINI_API_KEY", "reset": "pacific", "data_use": "may-train", "source": "https://ai.google.dev/gemini-api/docs/rate-limits", "checked": null,
+      "models": [ { "id": "gemini-2.0-flash", "context": 1048576, "tools": true, "vision": true, "limits": { "rpm": 15, "rpd": 200, "tpm": 1000000 } } ] },
+    { "id": "openrouter", "base_url": "https://openrouter.ai/api/v1", "key_env": "OPENROUTER_API_KEY", "reset": "utc", "data_use": "unknown", "source": "https://openrouter.ai/docs/api-reference/limits", "checked": null,
+      "models": [ { "id": "meta-llama/llama-3.3-70b-instruct:free", "context": 65536, "tools": true, "vision": false, "limits": { "rpm": 20, "rpd": 50 } } ] },
+    { "id": "mistral", "base_url": "https://api.mistral.ai/v1", "key_env": "MISTRAL_API_KEY", "reset": "rolling", "data_use": "may-train", "source": "https://docs.mistral.ai/deployment/laplateforme/tier/", "checked": null,
+      "models": [ { "id": "mistral-small-latest", "context": 32768, "tools": true, "vision": false, "limits": { "rpm": 60, "tpm": 500000 } } ] },
+    { "id": "github", "base_url": "https://models.github.ai/inference", "key_env": "GITHUB_TOKEN", "reset": "rolling", "data_use": "unknown", "source": "https://docs.github.com/en/github-models/prototyping-with-ai-models", "checked": null,
+      "models": [ { "id": "openai/gpt-4o-mini", "context": 8000, "tools": true, "vision": true, "limits": { "rpm": 15, "rpd": 150 } } ] },
+    { "id": "nvidia", "base_url": "https://integrate.api.nvidia.com/v1", "key_env": "NVIDIA_API_KEY", "reset": "rolling", "data_use": "unknown", "source": "https://build.nvidia.com/", "checked": null,
+      "models": [ { "id": "meta/llama-3.3-70b-instruct", "context": 131072, "tools": true, "vision": false, "limits": { "rpm": 40 } } ] },
+    { "id": "sambanova", "base_url": "https://api.sambanova.ai/v1", "key_env": "SAMBANOVA_API_KEY", "reset": "rolling", "data_use": "unknown", "source": "https://docs.sambanova.ai/", "checked": null,
+      "models": [ { "id": "Meta-Llama-3.3-70B-Instruct", "context": 131072, "tools": true, "vision": false, "limits": { "rpm": 20 } } ] },
+    { "id": "huggingface", "base_url": "https://router.huggingface.co/v1", "key_env": "HF_TOKEN", "reset": "rolling", "data_use": "unknown", "source": "https://huggingface.co/docs/inference-providers", "checked": null,
+      "models": [ { "id": "meta-llama/Llama-3.3-70B-Instruct", "context": 131072, "tools": true, "vision": false, "limits": { "rpm": 10 } } ] }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "name": "free-llm-proxy",
+  "version": "0.1.0",
+  "description": "One OpenAI-compatible endpoint over the free LLM API tiers you already have keys for. Open catalog, live limit tracking, visible routing. Zero dependencies.",
+  "type": "module",
+  "license": "MIT",
+  "author": "NHTanvir",
+  "bin": {
+    "free-llm-proxy": "dist/flp.mjs"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "typecheck": "tsc --noEmit",
+    "lint": "biome check .",
+    "test": "vitest run"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "2.6.11",
+    "@types/node": "22.20.8",
+    "esbuild": "0.28.2",
+    "typescript": "7.0.2",
+    "vitest": "5.1.2"
+  },
+  "keywords": [
+    "llm",
+    "openai-compatible",
+    "proxy",
+    "free-tier",
+    "groq",
+    "gemini",
+    "openrouter",
+    "router",
+    "failover"
+  ]
+}
